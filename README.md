@@ -1,5 +1,9 @@
 # Solar Forge Theme for JetBrains IDEs
 
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/36539-solar-forge-theme?label=JetBrains%20Marketplace&color=FFD300)](https://plugins.jetbrains.com/plugin/36539-solar-forge-theme)
+[![Downloads](https://img.shields.io/jetbrains/plugin/d/36539-solar-forge-theme?color=FF3D00)](https://plugins.jetbrains.com/plugin/36539-solar-forge-theme)
+[![License: MIT](https://img.shields.io/badge/License-MIT-98C379.svg)](LICENSE)
+
 Native JetBrains Islands Dark UI theme and matching editor and terminal color scheme. Built as a pure resource-only plugin with zero Java classes and no dependency on Material Theme UI.
 
 ## Palette
@@ -30,7 +34,7 @@ Native JetBrains Islands Dark UI theme and matching editor and terminal color sc
 
 ### From JetBrains Marketplace
 
-1. Open **Settings -> Plugins -> Marketplace**.
+1. Visit the [Solar Forge Theme Marketplace page](https://plugins.jetbrains.com/plugin/36539-solar-forge-theme) or open **Settings -> Plugins -> Marketplace**.
 2. Search for **Solar Forge Theme** and click **Install**.
 3. Open **Settings -> Appearance & Behavior -> Appearance** and select **Solar Forge Theme**.
 
