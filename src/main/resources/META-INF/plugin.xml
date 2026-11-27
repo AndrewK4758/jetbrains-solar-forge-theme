@@ -1,0 +1,31 @@
+<idea-plugin>
+  <id>dev.ak.theme.solarforge</id>
+  <name>Solar Forge Theme</name>
+  <version>1.0.0</version>
+  <vendor email="andrew@andrew-k.us" url="https://github.com/AndrewK4758/jetbrains-solar-forge-theme">Andrew Klapper</vendor>
+  <category>UI</category>
+  <idea-version since-build="253.0"/>
+
+  <description><![CDATA[
+    <p><b>Solar Forge Theme</b> is a native JetBrains Islands Dark UI theme and matching editor/terminal color scheme with no third-party UI plugin dependencies.</p>
+    <ul>
+      <li><b>Warm Tungsten Ash surfaces:</b> elevated outer window shell (#24221F) framing floating editor and tool-window islands (#181716) with subtle warm borders (#383530).</li>
+      <li><b>Dual accents:</b> Cyber Gold (#FFD300) for active focus, tabs, selections, and primary actions paired with Vermilion Blaze (#FF3D00) for inactive indicators, badges, and errors.</li>
+      <li><b>Polyglot syntax and terminal scheme:</b> Warm Bone (#E8E2D5) base text, calibrated syntax contrast across languages, and a complete 16-color ANSI terminal and block terminal palette.</li>
+      <li><b>Font-respecting:</b> does not hardcode editor, console, or UI font overrides, preserving your configured IDE typography and ligatures.</li>
+    </ul>
+  ]]></description>
+
+  <change-notes><![CDATA[
+    <ul>
+      <li><b>1.0.0:</b> Initial public JetBrains Marketplace release with native Islands Dark geometry, full editor and 16-color ANSI terminal scheme, crisp 20px toolbar/stripe icon sizing, and zero external plugin dependencies.</li>
+    </ul>
+  ]]></change-notes>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="SOLAR_FORGE" path="/themes/solar_forge.theme.json"/>
+    <bundledColorScheme id="Solar Forge" path="/colors/solar_forge.xml"/>
+  </extensions>
+</idea-plugin>
